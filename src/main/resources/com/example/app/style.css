@@ -1,0 +1,84 @@
+
+.sidebar-button {
+    -fx-background-color: #3fa188; /* أزرق متوسط يتناسب مع Sidebar */
+    -fx-text-fill: #ffffff; /* نص أبيض */
+    -fx-border-color: #5bc0be; /* حدود فاتحة */
+    -fx-border-width: 1px;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-font-size: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5,0,0,2);
+    -fx-cursor: hand;
+    -fx-padding: 12 25;
+}
+
+
+.sidebar-button:hover {
+    -fx-background-color: #319881; /* أزرق أفتح عند Hover */
+    -fx-border-color: #20806a;
+    -fx-effect: dropshadow(gaussian, rgb(35, 147, 120), 10,0,0,3);
+}
+
+.add-button {
+    -fx-background-color: #29d1ac; /* أخضر */
+    -fx-text-fill: white;
+}
+
+.add-button:hover{
+    -fx-background-color: #319881; /* أزرق أفتح عند Hover */
+    -fx-border-color: #20806a;
+    -fx-effect: dropshadow(gaussian, rgb(35, 147, 120), 10,0,0,3);
+}
+
+.cancle-button{
+    -fx-background-color: rgba(195, 14, 14, 0.87);
+    -fx-text-fill: white;
+}
+
+
+.cancle-button:hover{
+    -fx-background-color: #761616; /* أزرق أفتح عند Hover */
+    -fx-border-color: #632525;
+    -fx-effect: dropshadow(gaussian, rgb(144, 44, 44), 10,0,0,3);
+}
+
+/* TextArea شفاف 100% */
+.text-area {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+}
+
+/* الطبقة الداخلية */
+.text-area .content {
+    -fx-background-color: rgba(0, 0, 0, 0.25); /* أسود خفيف */
+    -fx-background-radius: 12;
+    -fx-padding: 10;
+}
+
+/* شيل خلفية الـ ScrollBar */
+.text-area .scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.text-area .viewport {
+    -fx-background-color: transparent;
+}
+
+
+.root {
+    -fx-background-color: #5e5d5d; /* رمادي فاتح جداً */
+}
+
+.root {
+    -fx-background-color: #8c8484;
+}
+
+
+
+
+
+
+
